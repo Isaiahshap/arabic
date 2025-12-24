@@ -254,11 +254,9 @@ export default function GroupThree() {
                   <div
                     key={groupId}
                     className={`p-4 border-2 ${
-                      submitted
-                        ? isCorrect
-                          ? "border-green-500 bg-green-50"
-                          : "border-red-500 bg-red-100"
-                        : "border-stone-300 bg-white"
+                      isCorrect
+                        ? "border-green-500 bg-green-50"
+                        : "border-red-500 bg-red-100"
                     }`}
                   >
                     <div className="flex justify-between items-start mb-2">
@@ -273,6 +271,13 @@ export default function GroupThree() {
                           Remove
                         </button>
                       )}
+                    </div>
+                    <div
+                      className={`text-sm font-medium mb-3 ${
+                        isCorrect ? "text-green-600" : "text-red-600"
+                      }`}
+                    >
+                      {isCorrect ? "✓ Correct" : "✗ Incorrect"}
                     </div>
                     <div className="grid grid-cols-1 md:grid-cols-3 gap-2 mb-2">
                       {cards.map((card, idx) => (
@@ -289,17 +294,12 @@ export default function GroupThree() {
                         </div>
                       ))}
                     </div>
-                    {submitted && word && (
+                    {submitted && word && !isCorrect && (
                       <div className="mt-2 pt-2 border-t border-stone-200">
-                        <div className={`text-sm font-medium ${isCorrect ? "text-green-600" : "text-red-600"}`}>
-                          {isCorrect ? "✓ Correct" : "✗ Incorrect"}
+                        <div className="text-xs text-red-600">
+                          Should be: {word.english} - {word.transliteration} -{" "}
+                          <span dir="rtl">{word.arabic}</span>
                         </div>
-                        {!isCorrect && (
-                          <div className="text-xs text-red-600 mt-1">
-                            Should be: {word.english} - {word.transliteration}{" "}
-                            - {word.arabic}
-                          </div>
-                        )}
                       </div>
                     )}
                   </div>
