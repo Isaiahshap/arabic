@@ -111,7 +111,7 @@ export default function MatchTransliteration() {
                 Score: {score} / {englishWords.length}
               </p>
               {score === englishWords.length && (
-                <p className="text-stone-600 mt-2">Masha'Allah! Allah hu akbar!</p>
+                <p className="text-stone-600 mt-2">Masha&apos;Allah!</p>
               )}
             </div>
           )}

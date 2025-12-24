@@ -178,7 +178,7 @@ export default function GroupThree() {
               </p>
               {score === groups.size && groups.size > 0 && (
                 <p className="text-stone-600 mt-2">
-                  Masha'Allah! Allah hu akbar!
+                  Masha&apos;Allah!
                 </p>
               )}
             </div>

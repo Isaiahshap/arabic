@@ -9,7 +9,7 @@ export default function Home() {
             Lebanese Arabic Vocabulary
           </h1>
           <p className="text-stone-600 text-lg mb-2">Masha'Allah, Yeshaya!</p>
-          <p className="text-stone-500">Allah hu akbar - let's learn together</p>
+          <p className="text-stone-500">Yalla — let's learn together</p>
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">

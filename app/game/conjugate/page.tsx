@@ -200,7 +200,7 @@ export default function Conjugate() {
               </p>
               {score === pronouns.length && (
                 <p className="text-stone-600 mt-2">
-                  Masha'Allah! Allah hu akbar!
+                  Masha&apos;Allah!
                 </p>
               )}
             </div>

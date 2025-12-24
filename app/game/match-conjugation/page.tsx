@@ -178,7 +178,7 @@ export default function MatchConjugation() {
               </p>
               {score === targetOptions.length && (
                 <p className="text-stone-600 mt-2">
-                  Masha'Allah! Allah hu akbar!
+                  Masha&apos;Allah!
                 </p>
               )}
             </div>

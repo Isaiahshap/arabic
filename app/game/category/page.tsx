@@ -169,7 +169,7 @@ export default function Category() {
               </p>
               {score === questions.length && (
                 <p className="text-stone-600 text-lg">
-                  Masha'Allah! Allah hu akbar! Perfect score!
+                  Masha&apos;Allah! Perfect score!
                 </p>
               )}
               {score >= questions.length * 0.8 && score < questions.length && (

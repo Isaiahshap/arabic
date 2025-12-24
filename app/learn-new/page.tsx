@@ -168,7 +168,7 @@ export default function LearnNew() {
             </p>
             {quizScore === allItems.length && (
               <p className="text-stone-600 text-lg mb-4">
-                Masha'Allah! Allah hu akbar! Perfect score!
+                Masha&apos;Allah! Perfect score!
               </p>
             )}
             {quizScore >= allItems.length * 0.7 && quizScore < allItems.length && (
